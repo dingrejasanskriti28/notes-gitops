@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
       - name: web
-        image: ghcr.io/sohamkaralkar/notes-application:f2df16a40e3b15c2f008e6f181405267fc4769b1
+        image: ghcr.io/dingrejasanskriti28/notes-application:159cab2b387f736c922881d0d82b97f0b07f8cc3
         ports:
         - containerPort: 8080
         readinessProbe:
